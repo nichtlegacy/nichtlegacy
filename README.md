@@ -46,7 +46,7 @@ My projects range from apps and integrations to self-hosted tools, often around 
 
 ### Plex & media automation
 
-- 📺 **[MediaWatch](https://github.com/nichtlegacy/MediaWatch)**: Monitor Plex, downloads and uptime in Discord.
+- 📺 **[MediaWatch](https://github.com/nichtlegacy/MediaWatch)**: Monitor Plex or Jellyfin, downloads and uptime in one live Discord dashboard.
 - 🎬 **[Plexboxd](https://github.com/nichtlegacy/Plexboxd)**: Rate films from Discord and send them to your Letterboxd diary.
 - 🎮 **[PlexRPC](https://github.com/nichtlegacy/PlexRPC)**: Show Plex playback in Discord Rich Presence.
 - 🔎 **[Letterboxd to Seerr](https://github.com/nichtlegacy/letterboxd-to-seerr)**: Open a Letterboxd film directly in Seerr.
@@ -58,14 +58,13 @@ My projects range from apps and integrations to self-hosted tools, often around 
 
 - 🎧 **[AstroBar](https://github.com/nichtlegacy/AstroBar)**: Control an ASTRO A50 Gen 4 from the macOS menu bar over USB HID.
 - 🎚️ **[GoXLR Utility for macOS](https://github.com/nichtlegacy/goxlr-utility/tree/macos-virtual-audio)**: My fork that adds virtual GoXLR audio devices on macOS.
-- 📻 **[ILoveMusic for macOS](https://github.com/nichtlegacy/ilovemusic_mac)**: A native menu bar radio player with live metadata and listening stats.
-- 🎛️ **[ILoveMusic Stream Deck](https://github.com/nichtlegacy/ilovemusic_streamdeck)**: Control the player with live Stream Deck keys.
+- 📻 **[ILoveMusic for macOS](https://github.com/nichtlegacy/ilovemusic-macos)**: A native menu bar radio player with live metadata and listening stats.
+- 🎛️ **[ILoveMusic Stream Deck](https://github.com/nichtlegacy/ilovemusic-streamdeck)**: Control the player with live Stream Deck keys.
 
 ### Personal data & visualizations
 
 - 🪪 **[Discord Presence API](https://github.com/nichtlegacy/discord-presence-api)**: Merge Lanyard and dcdn into one API and render presence cards.
 - 📊 **[Screen Time Exporter](https://github.com/nichtlegacy/screentime)**: Bring Mac and iOS usage data into Home Assistant, InfluxDB and Grafana.
-- 🍎 **[Apple Health Ingester](https://github.com/nichtlegacy/apple-health-ingester)**: Push Apple Health data into InfluxDB and Grafana.
 - 🗺️ **[System Map](https://github.com/nichtlegacy/system-map)**: Map your services, hosts and data flows as one clear diagram.
 - 🎞️ **[Letterboxd Graph](https://github.com/nichtlegacy/letterboxd-graph)**: Turn film activity into a contribution graph for GitHub.
 - 📈 **[Plex Graph](https://github.com/nichtlegacy/plex-graph)**: A contribution graph for Plex movie history.
