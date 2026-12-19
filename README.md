@@ -51,6 +51,7 @@ My projects range from apps and integrations to self-hosted tools, often around 
 - 🎮 **[PlexRPC](https://github.com/nichtlegacy/PlexRPC)**: Show Plex playback in Discord Rich Presence.
 - 🔎 **[Letterboxd to Seerr](https://github.com/nichtlegacy/letterboxd-to-seerr)**: Open a Letterboxd film directly in Seerr.
 - 🍿 **[Recomendarr](https://github.com/nichtlegacy/recomendarr)**: Film picks from your Letterboxd diary, each with a reason why.
+- 🎟️ **[marquee](https://github.com/nichtlegacy/marquee)**: Turn this week's Plex additions into one Discord poster that updates all week.
 - 🚪 **[Foyer](https://github.com/nichtlegacy/foyer)**: Onboarding and a wiki for the people you share your Plex server with.
 - 🎨 **[Kometa Config & Images](https://github.com/nichtlegacy/kometa-config-images)**: Collections, overlays and custom artwork for Plex.
 
