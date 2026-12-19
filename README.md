@@ -80,6 +80,7 @@ My projects range from apps and integrations to self-hosted tools, often around 
 
 ### Games & simulation
 
+- ✈️ **[Boarding Pass LS → VC](https://github.com/nichtlegacy/boarding-pass-ls-vc)**: A fan-made GTA VI boarding pass generator for flight GT406 to Vice City. *([Live](https://boardingpass.nichtlegacy.com/))*
 - 🎲 **[Landlord Sim](https://github.com/nichtlegacy/landlord-sim)**: Simulate who would have won a property-trading board game.
 
 ### Glance widgets
