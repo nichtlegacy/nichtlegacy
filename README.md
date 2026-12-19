@@ -90,6 +90,12 @@ My projects range from apps and integrations to self-hosted tools, often around 
 - 📶 **[MySpeed](https://github.com/nichtlegacy/glance-myspeed)**: Speed test results.
 - 🎮 **[Pokémon](https://github.com/nichtlegacy/glance-pokemon)**: A random Pokémon with artwork and stats.
 
+### Agent skills
+
+- 🧩 **[Kometa Skill](https://github.com/nichtlegacy/kometa-skill)**: Generate, review and debug Kometa YAML for Plex with Codex or Claude.
+- 🦊 **[Forgejo Skill](https://github.com/nichtlegacy/forgejo-skill)**: Work with the Forgejo API from a local Swagger mirror.
+- 🧱 **[Glance Skill](https://github.com/nichtlegacy/glance-skill)**: Build polished Glance widgets, layouts and shareable widget packages.
+
 <h2 align="center">Connect With Me</h2>
 <p align="center">
   <a href="https://discord.com/users/400672307833733121"><img alt="Discord" src="https://shieldcn.dev/badge/Discord.svg?logo=discord&variant=branded&size=sm" /></a>
